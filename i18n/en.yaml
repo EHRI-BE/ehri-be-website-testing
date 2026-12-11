@@ -14,10 +14,10 @@ contact:
   other: Contact
 
 services:
-  other: Services
+  other: EHRI-ERIC Resources & Services
 
 services-belgium:
-  other: Services in Belgium
+  other: EHRI-BE Resources & Services
 
 partners_funders:
   other: Partners/Funders
@@ -100,3 +100,36 @@ newsletter_privacy_text:
     **Mailing list privacy statement:** The European Holocaust Research Infrastructure’s Belgian national node (EHRI-BE) will only use the personal data you provide in this form to send you the EHRI-BE newsletter and other relevant updates about EHRI-BE activities and events. You may unsubscribe from the mailing list at any time by clicking the unsubscribe link in the footer of any email you receive from us or by contacting us at the following email address: info@ehri.be. 
     
     **Marketing platform disclaimer:** We use Flexmail as our marketing platform. By subscribing to EHRI-BE’s mailing list, you acknowledge that that your information will be transferred to Flexmail for processing. To learn more about Flexmail’s privacy practices, click [here](https://flexmail.be/en/privacy-policy/).
+
+resources-services:
+  other: Resources & Services
+
+ehri-for-chi:
+  other: EHRI for Collection Holding Institutions
+
+fellowships-training:
+  other: Fellowships & Training
+
+trace-be-fellowships:
+  other: TRACE-BE Fellowship Programme
+
+central-fellowships:
+  other: Conny Kristel Fellowship Programme
+
+workshops-seminars-events:
+  other: Workshops, Seminars & Events
+
+projects:
+  other: Projects
+
+current-projects:
+  other: Current Projects
+
+past-projects:
+  other: Past Projects
+
+newsletters-archive:
+  other: Newsletters Archive
+
+participants:
+  other: Participants

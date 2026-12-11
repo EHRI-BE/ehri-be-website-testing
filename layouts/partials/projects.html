@@ -1,0 +1,11 @@
+{{ $key := printf "%s.%s" .Type .Language }}
+{{ $data := index site.Data $key }}
+{{ if $data }}
+<div class="resource-cards">
+    {{ range $data }}
+        {{ partial "project-card" . }}
+    {{ end }}
+</div>
+{{ else }}
+    {{ errorf "Cannot find projects data for language '%s'" .Language }}
+{{ end }}

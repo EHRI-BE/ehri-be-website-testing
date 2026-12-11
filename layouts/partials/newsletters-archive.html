@@ -1,0 +1,12 @@
+{{ $key := printf "newsletters-archive.%s" .Language }}
+{{ $data := index site.Data $key }}
+{{ $resources := .Resources }}
+{{ if $data }}
+<div class="page-summaries">
+    {{ range $data }}
+        {{ partial "page-summary.html" (dict "RelPermalink" .url "Title" .title "Summary" .summary "Resources" $resources "Params" (dict "id" .id "Image" .image) "PublishDate" .date) }}
+    {{ end }}
+</div>
+{{ else }}
+    {{ errorf "Cannot find the newsletters archive data for language '%s'" .Language }}
+{{ end }}

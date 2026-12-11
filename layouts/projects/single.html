@@ -1,0 +1,14 @@
+{{ define "main" }}
+    <section class="page-content services">
+
+        <h1>{{ .Title }}</h1>
+        {{ .Content }}
+
+        {{ range slice "current-projects" "past-projects" }}
+            {{ with site.GetPage . }}
+                <h2><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
+                {{ partial "projects" . }}
+            {{ end }}
+        {{ end }}
+    </section>
+{{ end }}

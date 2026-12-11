@@ -1,0 +1,45 @@
+<div class="resource-card" id="resource-{{ .id }}" vocab="https://schema.org/" typeof="Service">
+    <div class="resource-img">
+        {{ $url := printf "images/%s" .image }}
+        {{ $imgpath := printf "static/%s" $url }}
+        {{ if fileExists $imgpath }}
+            <img class="person-image" src="{{ $url | relURL }}" alt="{{ .title }} image" property="image" />
+        {{ else }}
+            {{ $url := "images/cards-still-1.png" }}
+            <img class="person-image" src="{{ $url | relURL }}" alt="{{ .title }} image" property="image" />
+        {{ end }}
+    </div>
+    <div class="resource-info">
+        <header class="resource-card-header" property="name"><a href="{{ .url }}">{{ .title }}</a></header>
+        <a class="resource-icon " href="{{ .url }}" property="url"><span class="material-symbols-outlined">{{ .icon }}</span></a>
+        <div class="resource-description" property="description">
+            <div class="resource-card-details">
+                <div class="resource-card-details-dates">
+                    {{ if .startdate }}
+                        <span>{{ .startdate }}</span>
+                    {{ end }}
+                    {{ if .enddate }}
+                        <span> - </span>
+                        <span>{{ .enddate }}</span>
+                    {{ end }}
+                </div>
+                <div class="resource-card-details-participants">
+                    {{ if .participants }}
+                        <span>{{ i18n "participants" }}: {{ .participants }}</span>
+                    {{ end }}
+                </div>
+            </div>
+            {{ .content | page.RenderString (dict "display" "block") }}
+        </div>
+        <footer class="links">
+            {{ if .url }}
+                <a class="button-primary" href="{{ .url }}">{{ i18n "learn_more_about" (dict "Name" .title) }}</a>
+            {{ end }}
+            {{ if .links }}
+                {{ range .links }}
+                    <a class="button-primary" href="{{ .url }}">{{ .title }}</a>
+                {{ end }}
+            {{ end }}
+        </footer>
+    </div>
+</div>

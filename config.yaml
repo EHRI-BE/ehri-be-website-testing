@@ -69,27 +69,80 @@ taxonomies:
 # Menu configuration. Labels are in the i18n folders:
 menu:
   main:
-    - identifier: about
+
+    - identifier: about-ehri-be
       pageRef: about
       weight: 20
-    - identifier: partners
-      pageRef: partners
+    - identifier: about
+      parent: about-ehri-be
+      pageRef: about
       weight: 30
-    # - identifier: fellowships_training
-    #   pageRef: training
-    #   weight: 40
-    - identifier: services
-      pageRef: services
+    - identifier: partners
+      parent: about-ehri-be
+      pageRef: partners
       weight: 40
-    - identifier: services-belgium
-      pageRef: services-belgium
+    - identifier: contact
+      parent: about-ehri-be
+      pageRef: contact
       weight: 50
+
+    - identifier: resources-services
+      pageRef: resources-services
+      weight: 30
+    - identifier: services-belgium
+      parent: resources-services
+      pageRef: services-belgium
+      weight: 40
+    - identifier: services
+      parent: resources-services
+      pageRef: services
+      weight: 50
+    - identifier: ehri-for-chi
+      parent: resources-services
+      pageRef: ehri-for-chi
+      weight: 60
+    
+
+    - identifier: fellowships-training
+      pageRef: training
+      weight: 40
+    - identifier: trace-be-fellowships
+      parent: fellowships-training
+      pageRef: trace-be-fellowships
+      weight: 50
+    - identifier: central-fellowships
+      parent: fellowships-training
+      pageRef: central-fellowships
+      weight: 60
+    - identifier: workshops-seminars-events
+      parent: fellowships-training
+      pageRef: workshops-seminars-events
+      weight: 70
+
+    - identifier: projects
+      pageRef: projects
+      weight: 50
+    - identifier: current-projects
+      parent: projects
+      pageRef: current-projects
+      weight: 60
+    - identifier: past-projects
+      parent: projects
+      pageRef: past-projects
+      weight: 70
+    
     - identifier: news
       pageRef: news
       weight: 60
-    - identifier: contact
-      pageRef: contact
+    - identifier: latest-news
+      parent: news
+      pageRef: news
       weight: 70
+    - identifier: newsletters-archive
+      parent: news
+      pageRef: newsletters-archive
+      weight: 80
+    
   footer:
     - identifier: about
       pageRef: about
@@ -97,9 +150,10 @@ menu:
     - identifier: partners
       pageRef: partners
       weight: 30
-    - identifier: fellowships_training
-      pageRef: training
+    - identifier: contact
+      pageRef: contactg
       weight: 40
+      
   services:
     - identifier: portal
       pageRef: 'https://portal.ehri-project.eu/'

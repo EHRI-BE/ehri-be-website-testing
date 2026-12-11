@@ -1,0 +1,15 @@
+---
+
+- id: ehri-kg
+  title: EHRI-KG
+  url: https://ehri-kg.ehri-project.eu/
+  startdate: January 2025
+  enddate: January 2027
+  participants: Kazerne Dossin (EHRI-BE), NIOD (EHRI-NL)
+  #image: cards-still-1.png
+  content: |
+    EHRI-KG, funded by the OSCARS project and the European Union, developed a comprehensive Linked Open Data (LOD) Knowledge Graph that complements the EHRI Portal and supports semantic web and LOD standards.
+
+    The project converts the metadata of the EHRI Portal, which holds over 370,000 archival descriptions from about 2,000 institutions worldwide, into a knowledge graph. Its ontology extends the Records in Contexts Ontology (RiC-O) and reuses some schema.org concepts to represent Holocaust-related archival information.
+
+    The graph can be accessed in several ways: a Sampo-UI interface for faceted search and visualisations, a SPARQL endpoint for complex queries, an OpenAPI REST API, and a Lodview interface for browsing entities.
